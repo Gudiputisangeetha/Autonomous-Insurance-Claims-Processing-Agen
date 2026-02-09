@@ -1,0 +1,29 @@
+{
+    "extractedFields": {
+        "policyNumber": null,
+        "policyholderName": "or claimant for the purpose of defrauding or attempting to defraud the policyholder or claimant with regard",
+        "effectiveDates": null,
+        "incidentDate": null,
+        "incidentTime": null,
+        "incidentLocation": null,
+        "incidentDescription": null,
+        "claimant": "REPORTED TOOTHER (Specify) VEHOTH",
+        "thirdParties": "/ PROPERTY DAMAGED",
+        "contactDetails": null,
+        "assetType": "vehicle",
+        "assetId": null,
+        "estimatedDamage": null,
+        "claimType": null,
+        "attachments": null,
+        "initialEstimate": null
+    },
+    "missingFields": [
+        "policyNumber",
+        "incidentDate",
+        "incidentLocation",
+        "incidentDescription",
+        "claimType"
+    ],
+    "recommendedRoute": "Manual Review",
+    "reasoning": "Mandatory fields are missing and require human review."
+}

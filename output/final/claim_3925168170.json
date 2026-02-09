@@ -1,0 +1,22 @@
+{
+    "extractedFields": {
+        "policyNumber": "OTHER INSURANCE ON VEHICLE - CARRIER:WHERE CAN VEHICLE BE SEEN?:DESCRIBE DAMAGE",
+        "policyholderName": "PRIMARY E-MAIL ADDRESS:NAME OF INSURED (First, Middle, Last) INSURED'S MAILING ADDRESS",
+        "incidentDate": "PM",
+        "incidentTime": null,
+        "incidentLocation": "REPORT NUMBERPOLICE OR FIRE DEPARTMENT CONTACTED",
+        "incidentDescription": "(Check if same as owner)PHONE #CELL HOME BUSPRIMARY",
+        "claimant": "to a settlement or award payable for insurance proceeds shall be reported to the Colorado Division of Insurance within the Department of",
+        "thirdParties": "PRIMARY E-MAIL ADDRESS:DRIVER'S NAME AND ADDRESSNAIC CODE CARRIER OR AGENCY NAME POLICY NUMBERNON - VEHICLE? OTHER VEHICLE / PROPERTY DAMAGED",
+        "contactDetails": "PHONE #SECONDARYCELL HOME BUS",
+        "assetType": "vehicle",
+        "assetId": null,
+        "estimatedDamage": null,
+        "claimType": "Any person who knowingly, and with intent to injure, defraud or deceive any insurer, files a statement of claim",
+        "attachments": null,
+        "initialEstimate": null
+    },
+    "missingFields": [],
+    "recommendedRoute": "Manual Review",
+    "reasoning": "Default routing due to claim complexity."
+}
